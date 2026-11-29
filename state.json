@@ -1632,12 +1632,12 @@
   "sources": {
     "fire": {
       "initialized": true,
-      "last_success": "2026-11-29T19:37:01.719050+00:00",
-      "records": 3
+      "last_success": "2026-11-29T19:42:17.769233+00:00",
+      "records": 2
     },
     "news": {
       "initialized": true,
-      "last_success": "2026-11-29T19:37:01.719050+00:00",
+      "last_success": "2026-11-29T19:42:17.769233+00:00",
       "records": 47
     },
     "reddit": {
