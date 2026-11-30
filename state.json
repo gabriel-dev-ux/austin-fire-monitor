@@ -1576,12 +1576,12 @@
   "sources": {
     "fire": {
       "initialized": true,
-      "last_success": "2026-11-30T06:57:19.717706+00:00",
-      "records": 1
+      "last_success": "2026-11-30T07:02:21.951886+00:00",
+      "records": 0
     },
     "news": {
       "initialized": true,
-      "last_success": "2026-11-30T06:57:19.717706+00:00",
+      "last_success": "2026-11-30T07:02:21.951886+00:00",
       "records": 100
     },
     "reddit": {
