@@ -1514,12 +1514,12 @@
   "sources": {
     "fire": {
       "initialized": true,
-      "last_success": "2026-12-06T11:29:21.446062+00:00",
+      "last_success": "2026-12-06T11:34:38.935141+00:00",
       "records": 1
     },
     "news": {
       "initialized": true,
-      "last_success": "2026-12-06T11:29:21.446062+00:00",
+      "last_success": "2026-12-06T11:34:38.935141+00:00",
       "records": 100
     },
     "reddit": {
