@@ -1591,12 +1591,12 @@
   "sources": {
     "fire": {
       "initialized": true,
-      "last_success": "2026-12-18T19:12:01.571008+00:00",
-      "records": 4
+      "last_success": "2026-12-18T19:42:08.676609+00:00",
+      "records": 2
     },
     "news": {
       "initialized": true,
-      "last_success": "2026-12-18T19:12:01.571008+00:00",
+      "last_success": "2026-12-18T19:42:08.676609+00:00",
       "records": 100
     },
     "reddit": {
