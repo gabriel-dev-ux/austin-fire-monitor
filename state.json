@@ -1541,12 +1541,12 @@
   "sources": {
     "fire": {
       "initialized": true,
-      "last_success": "2027-01-01T14:53:42.900307+00:00",
+      "last_success": "2027-01-01T14:59:00.423538+00:00",
       "records": 1
     },
     "news": {
       "initialized": true,
-      "last_success": "2027-01-01T14:53:42.900307+00:00",
+      "last_success": "2027-01-01T14:59:00.423538+00:00",
       "records": 100
     },
     "reddit": {
