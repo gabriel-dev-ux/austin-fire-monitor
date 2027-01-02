@@ -1529,12 +1529,12 @@
   "sources": {
     "fire": {
       "initialized": true,
-      "last_success": "2027-01-02T13:37:11.999365+00:00",
-      "records": 2
+      "last_success": "2027-01-02T13:42:15.263142+00:00",
+      "records": 1
     },
     "news": {
       "initialized": true,
-      "last_success": "2027-01-02T13:37:11.999365+00:00",
+      "last_success": "2027-01-02T13:42:15.263142+00:00",
       "records": 100
     },
     "reddit": {
